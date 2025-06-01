@@ -1,7 +1,7 @@
 site_name: ML Face Attributes Recognition
-site_url: https://izz0000.github.io/face-attributes-recognition
+site_url: https://ezz256.github.io/face-attributes-recognition
 repo_name: face-attributes-recognition
-repo_url: https://github.com/izz0000/face-attributes-recognition
+repo_url: https://github.com/ezz256/face-attributes-recognition
 nav:
   - Overview: index.md
   - How to use: how-to-use.md
@@ -42,9 +42,9 @@ plugins:
 extra:
   social:
     - icon: fontawesome/brands/github-alt
-      link: https://github.com/izz0000/
+      link: https://github.com/ezz256/
     - icon: fontawesome/brands/linkedin
-      link: https://www.linkedin.com/in/izzeddin-ahmad/
+      link: https://www.linkedin.com/in/ezzedin-shamardal/
 
 markdown_extensions:
   - tables
@@ -62,4 +62,4 @@ markdown_extensions:
   - attr_list
 
 copyright: |
-  &copy; 2025 <a href="https://github.com/izz0000"  target="_blank">Izzeddin Ahmad</a>
+  &copy; 2025 <a href="https://github.com/ezz256"  target="_blank">Ezzedin Shamardal</a>
